@@ -14,6 +14,9 @@
         <Label Content="Label" HorizontalAlignment="Left" Height="32" Margin="70,32,0,0" VerticalAlignment="Top" Width="54"/>
         <Label Content="Label" HorizontalAlignment="Left" Height="21" Margin="70,114,0,0" VerticalAlignment="Top" Width="54"/>
         <Label Content="Label" HorizontalAlignment="Left" Height="46" Margin="70,171,0,0" VerticalAlignment="Top" Width="54"/>
+        <Button Content="Button" HorizontalAlignment="Left" Height="24" Margin="420,261,0,0" VerticalAlignment="Top" Width="44"/>
+        <Button Content="Button" HorizontalAlignment="Left" Height="31" Margin="515,279,0,0" VerticalAlignment="Top" Width="55"/>
+        <Button Content="Button" HorizontalAlignment="Left" Height="21" Margin="342,363,0,0" VerticalAlignment="Top" Width="48"/>
 
     </Grid>
 </Window>
