@@ -18,6 +18,7 @@
         <Button Content="Button" HorizontalAlignment="Left" Height="31" Margin="515,279,0,0" VerticalAlignment="Top" Width="55"/>
         <Button Content="Button" HorizontalAlignment="Left" Height="21" Margin="342,363,0,0" VerticalAlignment="Top" Width="48"/>
         <GroupBox HorizontalAlignment="Left" Height="58" Header="GroupBox" Margin="113,273,0,0" VerticalAlignment="Top" Width="59"/>
+        <Border BorderBrush="Black" BorderThickness="1" HorizontalAlignment="Left" Height="164" Margin="515,48,0,0" VerticalAlignment="Top" Width="115"/>
 
     </Grid>
 </Window>
