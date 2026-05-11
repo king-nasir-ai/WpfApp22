@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:WpfApp22"
         mc:Ignorable="d"
         Title="MainWindow" Height="450" Width="800">
-    <Grid x:Name="txtGetal1">
+    <Grid x:Name="txtGetal1" Background="#FFFB0BE7">
         <Button x:Name="btndoe" Content="delen" HorizontalAlignment="Left" Height="44" Margin="283,279,0,0" VerticalAlignment="Top" Width="117" Click="btndoe_Click"/>
         <TextBox x:Name="txtGetal2" HorizontalAlignment="Left" Height="31" Margin="302,140,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="118"/>
         <Label x:Name="lblResultaat" Content="" HorizontalAlignment="Left" Height="39" Margin="178,217,0,0" VerticalAlignment="Top" Width="482"/>
